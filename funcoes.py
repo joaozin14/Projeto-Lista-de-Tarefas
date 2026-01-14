@@ -32,11 +32,11 @@ def excluir_item_lista(lista):
     indice_entrada_usuario = input("Digite o item que quér excluir a partir do índice: ")
 
     try:
-        indice = int(indice_entrada_usuario) # Converte a entrada para número
+        indice = int(indice_entrada_usuario) 
         
-        # Verifica se o índice existe na lista
+        
         if 0 <= indice < len(lista):
-            item_removido = lista.pop(indice) # .pop() remove e retorna o item
+            item_removido = lista.pop(indice)
             print(f"Tarefa '{item_removido}' excluída com sucesso!")
         else:
             print("Erro: Esse índice não existe na lista!")
@@ -44,6 +44,7 @@ def excluir_item_lista(lista):
     except ValueError:
         print("Erro: Digite apenas números inteiros para o índice!")
 
+#Função para limpar a lista completamente, deixando ela vazia
 def limpar_lista(lista):
     if lista == []:
         print("Não á itens na lista!")
